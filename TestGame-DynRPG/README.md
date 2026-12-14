@@ -23,15 +23,15 @@ you should see.
 
 | Plugin | Author | DLL | Download | Source code | Tested on | Documentation |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dynamic Text Plugin (DynText) 1.10 | Kazesui | `DynTextPlugin.dll` | [DynRPG-Plugin-Archive/dyntext](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyntext) | not released | Map 17, DynTextPlugin | [Docs/dyntext](Docs/dyntext) |
-| DynParams 1.2.2.1 | Aubrey the Bard | `DynParams.dll` | [DynRPG-Plugin-Archive/dynparams](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams) | [dynparams/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams/src) | Map 22, DynParams | [Docs/dynparams](Docs/dynparams) |
+| Dynamic Text Plugin (DynText) 1.10 | Kazesui | `DynTextPlugin.dll` | [DynRPG-Plugin-Archive/dyntext](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyntext) | not released | Map 17, DynTextPlugin | [dyntext](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyntext) |
+| DynParams 1.2.2.1 | Aubrey the Bard | `DynParams.dll` | [DynRPG-Plugin-Archive/dynparams](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams) | [dynparams/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams/src) | Map 22, DynParams | [dynparams](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams) |
 | Particle Effects V1 | Kazesui | not archived yet | not archived yet | not released | Map 23, Particle Effects V1 | none yet |
-| Particle Effects V2 2.01 | Kazesui | `KazeParticles.dll` | [DynRPG-Plugin-Archive/particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) | not released | Map 24, Particle Effects V2 | [Docs/particle_effects_v2](Docs/particle_effects_v2) |
-| Main Menu Game Playtime Clock 4.1 (game_clock) | PepsiOtaku | `game_clock.dll` | [DynRPG-Plugin-Archive/game_clock](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock) | [game_clock/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock/src) | Map 25, game_clock | [Docs/game_clock](Docs/game_clock) |
-| CMS Tools: Advanced Faster ATB 2.0 (faster_atb_advanced) | PepsiOtaku | `faster_atb_advanced.dll` | [DynRPG-Plugin-Archive/faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) | [faster_atb_advanced/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced/src) | Map 26, faster_atb_advanced | [Docs/faster_atb_advanced](Docs/faster_atb_advanced) |
-| Pathfinder | anti-freak | `Pathfinder.dll` | [DynRPG-Plugin-Archive/pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) | [pathfinder/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder/src) | Map 27, Pathfinder | [Docs/pathfinder](Docs/pathfinder) |
-| Kaze Line of Sight Plugin 1.01 (KazeLoS) | Kazesui | `KazeLoS.dll` | [DynRPG-Plugin-Archive/kazelos](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/kazelos) | not released | Map 28, KazeLoS | [Docs/kazelos](Docs/kazelos) |
-| DynDataAccess 1.2 | Aubrey the Bard, DJC, xshobux | `DynDataAccess.dll` | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/blob/master/DynDataAccess/DynPlugins/DynDataAccess.dll) | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/tree/master/DynDataAccess/DynPlugins/DynDataAccess) | Map 29, DynDataAccess (the enemy commands run in the battle against troop 89, started from that map) | [Docs/dyndataaccess](Docs/dyndataaccess) |
+| Particle Effects V2 2.01 | Kazesui | `KazeParticles.dll` | [DynRPG-Plugin-Archive/particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) | not released | Map 24, Particle Effects V2 | [particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) |
+| Main Menu Game Playtime Clock 4.1 (game_clock) | PepsiOtaku | `game_clock.dll` | [DynRPG-Plugin-Archive/game_clock](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock) | [game_clock/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock/src) | Map 25, game_clock | [game_clock](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock) |
+| CMS Tools: Advanced Faster ATB 2.0 (faster_atb_advanced) | PepsiOtaku | `faster_atb_advanced.dll` | [DynRPG-Plugin-Archive/faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) | [faster_atb_advanced/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced/src) | Map 26, faster_atb_advanced | [faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) |
+| Pathfinder | anti-freak | `Pathfinder.dll` | [DynRPG-Plugin-Archive/pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) | [pathfinder/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder/src) | Map 27, Pathfinder | [pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) |
+| Kaze Line of Sight Plugin 1.01 (KazeLoS) | Kazesui | `KazeLoS.dll` | [DynRPG-Plugin-Archive/kazelos](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/kazelos) | not released | Map 28, KazeLoS | [kazelos](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/kazelos) |
+| DynDataAccess 1.2 | Aubrey the Bard, DJC, xshobux | `DynDataAccess.dll` | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/blob/master/DynDataAccess/DynPlugins/DynDataAccess.dll) | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/tree/master/DynDataAccess/DynPlugins/DynDataAccess) | Map 29, DynDataAccess (the enemy commands run in the battle against troop 89, started from that map) | [dyndataaccess](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyndataaccess) |
 
 Notes on the tests:
 
@@ -61,7 +61,8 @@ These need no plugin:
 - [CortiWins/CortiPluginCollection](https://github.com/CortiWins/CortiPluginCollection):
   Corti's plugins.
 
-`Docs/` holds the documentation each plugin was released with, one folder per plugin, unchanged.
+The documentation each plugin was released with is in oulianov/DynRPG-Plugin-Archive, one
+folder per plugin (see the Documentation column).
 
 ## Editing the project
 
