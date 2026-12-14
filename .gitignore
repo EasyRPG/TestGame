@@ -34,4 +34,5 @@ TestGame-Maniac/colour.png
 TestGame-Maniac/m_colour.png
 TestGame-Maniac/screenshot.png
 TestGame-Maniac/pic_screenshot.png
-TestGame-Maniac/Picture/Screenshot_a.png
+TestGame-Maniac/Picture/Screenshot_a.png# exclude the rpgsync scripts (https://github.com/oulianov/rpgsync)
+Scripts/
