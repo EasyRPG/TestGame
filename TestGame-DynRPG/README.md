@@ -44,6 +44,8 @@ Notes on the tests:
   In RPG_RT, `Particle.PNG` must be in `DynPlugins` beside the DLL.
 - **Particle Effects V2**: every command is tested but `pfx_load_effect`, which does nothing in
   the plugin.
+  Use DynRPG 0.20 or later in RPG_RT: the version that comes with the plugin (0.13b) can add
+  garbage to a text at the end of a comment.
 
 ## Commands of DynRPG and EasyRPG Player
 
