@@ -25,8 +25,8 @@ you should see.
 | --- | --- | --- | --- | --- | --- | --- |
 | Dynamic Text Plugin (DynText) 1.10 | Kazesui | `DynTextPlugin.dll` | [DynRPG-Plugin-Archive/dyntext](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyntext) | not released | Map 17, DynTextPlugin | [dyntext](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyntext) |
 | DynParams 1.2.2.1 | Aubrey the Bard | `DynParams.dll` | [DynRPG-Plugin-Archive/dynparams](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams) | [dynparams/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams/src) | Map 22, DynParams | [dynparams](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dynparams) |
-| Particle Effects V1 | Kazesui | not archived yet | not archived yet | not released | Map 23, Particle Effects V1 | none yet |
-| Particle Effects V2 2.01 | Kazesui | `KazeParticles.dll` | [DynRPG-Plugin-Archive/particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) | not released | Map 24, Particle Effects V2 | [particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) |
+| Particle Effects V1 | Kazesui | `ParticleEffects.dll` (and `Particle.PNG`) | [DynRPG-Plugin-Archive/particle_effects_v1](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v1) | [particle_effects_v1/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v1/src) | Map 23, Particle Effects V1 | [particle_effects_v1](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v1) |
+| Particle Effects V2 2.01 | Kazesui | `KazeParticles.dll` | [DynRPG-Plugin-Archive/particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) | [particle_effects_v2/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2/src) | Map 24, Particle Effects V2 | [particle_effects_v2](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/particle_effects_v2) |
 | Main Menu Game Playtime Clock 4.1 (game_clock) | PepsiOtaku | `game_clock.dll` | [DynRPG-Plugin-Archive/game_clock](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock) | [game_clock/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock/src) | Map 25, game_clock | [game_clock](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/game_clock) |
 | CMS Tools: Advanced Faster ATB 2.0 (faster_atb_advanced) | PepsiOtaku | `faster_atb_advanced.dll` | [DynRPG-Plugin-Archive/faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) | [faster_atb_advanced/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced/src) | Map 26, faster_atb_advanced | [faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) |
 | Pathfinder | anti-freak | `Pathfinder.dll` | [DynRPG-Plugin-Archive/pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) | [pathfinder/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder/src) | Map 27, Pathfinder | [pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) |
@@ -41,6 +41,9 @@ Notes on the tests:
   variable to one value and starts a battle, where the speed of the gauges shows.
 - **Particle Effects V1** numbers its effects and doesn't save them: start a new game before
   testing that map.
+  In RPG_RT, `Particle.PNG` must be in `DynPlugins` beside the DLL.
+- **Particle Effects V2**: every command is tested but `pfx_load_effect`, which does nothing in
+  the plugin.
 
 ## Commands of DynRPG and EasyRPG Player
 
