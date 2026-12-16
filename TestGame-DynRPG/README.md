@@ -36,7 +36,8 @@ you should see.
 Notes on the tests:
 
 - **game_clock** has no commands. Its map shows the variables it writes, and tells you to
-  open the main menu, save and load.
+  open the main menu, save and load. One person opens the other scenes that show its
+  background, one after the other.
 - **faster_atb_advanced** has no commands either. Each person on its map sets the speed
   variable to one value and starts a battle, where the speed of the gauges shows.
 - **Particle Effects V1** numbers its effects and doesn't save them: start a new game before
