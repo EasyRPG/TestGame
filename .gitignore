@@ -26,6 +26,10 @@ Save*
 # exclude Patch related files
 DynPlugins/
 *.log
+# exclude rpgsync scripts (https://github.com/oulianov/rpgsync)
+Scripts/
+# exclude program shortcuts
+*.lnk
 # exclude test suite generated files (Maniac)
 TestGame-Maniac/Screenshot/
 TestGame-Maniac/Text/text_export.txt
