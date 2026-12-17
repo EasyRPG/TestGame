@@ -14,6 +14,10 @@ URL: https://modrinth.com/resourcepack/pixel-twemoji-9x
 The font TinyUnicode used in the TestGame-Maniac is made by DuffsDevice, and licensed under a Creative Commons Attribution 4.0 International license.
 URL: https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=468
 
+The maps 30 to 40 of the TestGame-DynRPG are the demos of the DynRPG plugins, made by the authors of the plugins (see its README.md).
+The pictures `her_aim.png`, `Pixel4.png` and `Particle2.png` used in the TestGame-DynRPG come from the demos of Kazesui's plugins.
+The picture `DynPlugins/Particle.png` of the TestGame-DynRPG comes with Kazesui's plugin Particle Effects V1.
+
 The following EasyRPG RTP materials are licensed under a Creative Commons Attribution 4.0 International license.
 
 License URL: http://creativecommons.org/licenses/by/4.0/
@@ -21,9 +25,20 @@ License URL: http://creativecommons.org/licenses/by/4.0/
 Asset⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀|Year|Authors and License|Authors' URL
  :- | :- | :- | :-
 **📁 `Backdrop`**|  
-└⠀ `Sky2.png` | 2015 |  Tom Lemmens [CC-BY] [OGA-BY] | https://github.com/lemtom
+├⠀ `Sky2.png` | 2015 |  Tom Lemmens [CC-BY] [OGA-BY] | https://github.com/lemtom
+└⠀ `planet1.png` | 2015 |  Tom Lemmens [CC-BY] [OGA-BY] | https://github.com/lemtom
 **📁 `Battle`**|  
+├⠀ `Blow.png` | 2022 | Someoneman [cc0] | https://github.com/Someoneman
 └⠀ `Sword1.png` | 2022 | Someoneman [cc0] | https://github.com/Someoneman
+**📁 `BattleCharSet`**|  
+├⠀ `Man2 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man2 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man3 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man3 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man4 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man4 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man5 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+└⠀ `Man5 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
 **📁 `BattleWeapon`**|  
 └⠀ `Weapon.png` | 2010 | russidan (Alephman) [CC-BY] | None
 **📁 `CharSet`**|  

@@ -1,4 +1,0 @@
-[Execute]
-Action=ExecProgram
-command=exitgame
-next=

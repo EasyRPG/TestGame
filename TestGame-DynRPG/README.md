@@ -1,6 +1,6 @@
 # TestGame-DynRPG
 
-Tests of the [DynRPG](https://rewking.com/dynrpg/) plugins that EasyRPG Player emulates.
+Tests of the [DynRPG](https://rewrking.github.io/DynRPG/) plugins that EasyRPG Player emulates.
 DynRPG is a patch for RPG Maker 2003 that loads plugins (DLL files) from the `DynPlugins`
 folder of a game. EasyRPG Player doesn't run the DLLs: it reimplements each plugin.
 
@@ -16,7 +16,6 @@ you should see.
   and patch `RPG_RT.exe` with DynRPG.
 - game_clock and faster_atb_advanced change the game without being called by a comment, so
   the Player only runs them for games that use them: either their DLL is in `DynPlugins`, or
-  (once [EasyRPG/Player#3740](https://github.com/EasyRPG/Player/pull/3740) is merged)
   `DynRPG.ini` has their section, as it does here.
 
 ## Plugins
@@ -31,7 +30,7 @@ you should see.
 | CMS Tools: Advanced Faster ATB 2.0 (faster_atb_advanced) | PepsiOtaku | `faster_atb_advanced.dll` | [DynRPG-Plugin-Archive/faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) | [faster_atb_advanced/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced/src) | Map 26, faster_atb_advanced | [faster_atb_advanced](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/faster_atb_advanced) |
 | Pathfinder | anti-freak | `Pathfinder.dll` | [DynRPG-Plugin-Archive/pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) | [pathfinder/src](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder/src) | Map 27, Pathfinder | [pathfinder](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/pathfinder) |
 | Kaze Line of Sight Plugin 1.01 (KazeLoS) | Kazesui | `KazeLoS.dll` | [DynRPG-Plugin-Archive/kazelos](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/kazelos) | not released | Map 28, KazeLoS | [kazelos](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/kazelos) |
-| DynDataAccess 1.2 | Aubrey the Bard, DJC, xshobux | `DynDataAccess.dll` | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/blob/master/DynDataAccess/DynPlugins/DynDataAccess.dll) | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/tree/master/DynDataAccess/DynPlugins/DynDataAccess) | Map 29, DynDataAccess (the enemy commands run in the battle against troop 89, started from that map) | [dyndataaccess](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyndataaccess) |
+| DynDataAccess 1.2 | Aubrey the Bard, DJC, xshobux | `DynDataAccess.dll` | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/blob/master/DynDataAccess/DynPlugins/DynDataAccess.dll) | [AubreyTheBard/DynDataAccess](https://github.com/AubreyTheBard/DynDataAccess/tree/master/DynDataAccess/DynPlugins/DynDataAccess) | Map 29, DynDataAccess (the enemy commands run in the battle against troop 91, started from that map) | [dyndataaccess](https://github.com/oulianov/DynRPG-Plugin-Archive/tree/main/dyndataaccess) |
 
 Notes on the tests:
 
@@ -42,11 +41,39 @@ Notes on the tests:
   variable to one value and starts a battle, where the speed of the gauges shows.
 - **Particle Effects V1** numbers its effects and doesn't save them: start a new game before
   testing that map.
-  In RPG_RT, `Particle.PNG` must be in `DynPlugins` beside the DLL.
+  In RPG_RT, `Particle.png` must be in `DynPlugins` beside the DLL: it is already there.
 - **Particle Effects V2**: every command is tested but `pfx_load_effect`, which does nothing in
   the plugin.
   Use DynRPG 0.20 or later in RPG_RT: the version that comes with the plugin (0.13b) can add
   garbage to a text at the end of a comment.
+
+## Original demos
+
+The demos that the plugins were released with. The cave in the room of a plugin leads to its
+demo, the stairs in the demo lead back.
+
+| Plugin | Map of the demo |
+| --- | --- |
+| DynText | Map 33 |
+| DynParams | Map 34 |
+| Particle Effects V1 | Maps 35 to 38 (the shift key goes to the next one) |
+| Particle Effects V2 | Map 39 |
+| game_clock | Map 40 |
+| Pathfinder | Map 30, common event 4 |
+| KazeLoS | Map 31 |
+| DynDataAccess | Map 32, common events 5 and 6, troops 92 to 94 |
+
+faster_atb_advanced has no demo. The events are the original ones, except for:
+
+- **Graphics and sounds:** files of the RTP, or of unknown origin, are replaced by free ones.
+  The tiles of the Particle Effects V2 map are set again for the free Dungeon chipset.
+- **Numbers:** switches, variables, troops and common events that this project already uses
+  have other numbers.
+- **Particle Effects V1:** maps 1 to 7 of its demo can't be reached in the game and are left out.
+- **Particle Effects V2:** the demo ended on a black screen, now it goes back to the room.
+  Its black smoke uses `Particle2.png`, because `particle.png` is missing in the download.
+- **DynDataAccess:** only the slimes of its battles have a graphic here, the other monsters are
+  only visible with the RTP.
 
 ## Commands of DynRPG and EasyRPG Player
 
@@ -75,3 +102,8 @@ folder per plugin (see the Documentation column).
 The maps and the database are edited with [rpgsync](https://github.com/oulianov/rpgsync),
 as Python scripts in a `Scripts` folder that git ignores: run `rpgsync pull` in this folder
 to create them.
+
+## Other documentation
+
+- [DynRPG](https://wiki.easyrpg.org/development/technical-details/patches/dynrpg) on the EasyRPG Wiki
+- [DynRPG](https://www.makerpendium.de/wiki/DynRPG) on Makerpendium
